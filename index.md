@@ -54,3 +54,14 @@ Welcome to [Horizon](https://github.com/thysrael/Horizon), an AI-driven informat
 </ul>
 
 </div>
+
+## Bản tin hàng ngày
+
+{% assign vi_posts = site.posts | where: "lang", "vi" %}
+{% for post in vi_posts limit:20 %} - [{{ post.date | date: "%Y-%m-%d" }}]({{ post.url }})
+{% else %} - *Chưa có bản tin*
+{% endfor %}
+
+
+
+
